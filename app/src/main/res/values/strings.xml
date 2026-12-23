@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">The Creator</string>
+    <string name="sanctuary_subtitle">Shape land, nurture life, and guide civilizations through ages.</string>
+    <string name="sanctuary_offline_badge">OFFLINE REALMS</string>
+    <string name="sanctuary_slot_label">World Slot %1$d</string>
+    <string name="sanctuary_empty_title">Unformed Void</string>
+    <string name="sanctuary_empty_hint">Forge a new realm with its own terrain and governing laws.</string>
+    <string name="action_create_world">Create World</string>
+    <string name="action_enter_realm">Enter Realm</string>
+    <string name="action_delete_world">Delete</string>
+    <string name="dialog_delete_title">Dissolve this world?</string>
+    <string name="dialog_delete_message">\"%1$s\" and its entire chronicle will be permanently erased from this slot.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm_delete">Dissolve</string>
+    <string name="genesis_title">Forge New World</string>
+    <string name="genesis_name_label">World Name</string>
+    <string name="genesis_terrain_label">Starting Landscape</string>
+    <string name="genesis_rules_label">World Archetype</string>
+    <string name="action_ignite_world">Begin Creation</string>
+    <string name="nav_world">World</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_rules">Rules</string>
+    <string name="nav_chronicle">Chronicle</string>
+    <string name="cd_back_to_sanctuary">Back to world slots</string>
+    <string name="cd_play_pause">Toggle simulation playback</string>
+    <string name="cd_time_jump">Jump forward in time</string>
+    <string name="cd_random_name">Generate random mythic world name</string>
+    <string name="cd_recenter_map">Recenter world view</string>
+    <string name="cd_auto_save">World auto-saved locally</string>
+    <string name="oracle_input_placeholder">Speak a decree or question…</string>
+    <string name="oracle_send">Speak</string>
+    <string name="time_jump_title">Leap Through the Ages</string>
+    <string name="time_jump_desc">Advance the simulation instantly. Civilizations, ecosystems, faith, and borders will evolve according to your World Rules.</string>
+</resources>
